@@ -1,21 +1,26 @@
 # Centro de mando simulado
 
-Panel de consola que resume unidades, alertas y tareas de un ejercicio.
+Panel de consola que resume unidades, alertas y tareas de un ejercicio simulado. Proyecto educativo de práctica de Carlos Destrades (nonenine6534), datos ficticios.
 
-Categoría: Sistemas militares (simulación y gestión). Proyecto de Carlos Destrades (nonenine6534), parte de su serie de 70 repositorios de práctica.
+## Problema que resuelve
+En un ejercicio, una lista plana de tareas y alertas esconde lo urgente. Este panel ordena **alertas y tareas pendientes por prioridad**, cuenta unidades operativas y permite completar tareas sin borrar el historial.
 
-## Cómo correrlo
-
+## Cómo ejecutarlo
 ```bash
 python3 main.py
+python3 test_main.py
+```
+Sin dependencias externas.
+
+## Ejemplo
+```text
+Unidades operativas: 2/3
+ALERTA [alta] Viento fuerte en la zona de ejercicio
+Tareas pendientes por prioridad:
+- [alta] Suspender práctica al aire libre (Bravo)
 ```
 
-## Qué incluye
-
-- Código fuente pequeño, comentado y ejecutable sin dependencias externas.
-- Datos de ejemplo para probarlo al instante.
-- `main.py` con gestor en memoria y demo.
-
-## Nota
-
-Proyecto educativo y de simulación/gestión. No contiene instrucciones de armas ni datos reales sensibles.
+## Mejora del 2026-12-27
+- Modelo propio (unidades, alertas y tareas con prioridad) en vez de un gestor genérico repetido.
+- Pendientes ordenadas por prioridad, completar tarea y validación de prioridades.
+- `test_main.py` con 2 pruebas.
